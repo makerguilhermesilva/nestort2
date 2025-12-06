@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Polvo - Fato Interessante</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #e6f8fa;
+      --accent-1: #007a8a;
+      --accent-2: #00bcd4;
+      --card: #c9f0f2;
+      --muted: #bfeef1;
+      --text: #033;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:'Poppins',sans-serif;background:var(--bg);color:var(--text)}
+    header{background:linear-gradient(180deg,var(--accent-1),var(--accent-2));color:#fff;text-align:center;padding:2.2rem 1rem}
+    header h1{margin:0;font-size:2.4rem}
+    main{max-width:1000px;margin:1.8rem auto;padding:1rem}
+    .card{background:var(--card);padding:1.4rem;border-radius:14px;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+    .hero{display:grid;grid-template-columns:1fr 330px;gap:1rem;align-items:center}
+    img{width:100%;border-radius:10px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+    h2{color:#00596b;margin:1rem 0;border-left:6px solid var(--accent-2);padding-left:.7rem}
+    p,li{font-size:1rem}
+    .stats{display:flex;flex-wrap:wrap;gap:12px;margin-top:.8rem}
+    .stat{background:var(--muted);padding:.6rem .9rem;border-radius:10px;min-width:150px;text-align:center}
+    .stat strong{display:block;font-size:1.2rem}
+    .fun{background:#fff;border-radius:10px;padding:.9rem;margin-top:1rem;border-left:6px solid var(--accent-2)}
+    .cta-row{margin-top:1.3rem;display:flex;flex-wrap:wrap;gap:10px}
+    .btn{background:var(--accent-1);color:#fff;padding:.6rem .9rem;border-radius:8px;font-weight:600;text-decoration:none}
+    .btn.secondary{background:var(--accent-2);color:#033}
+    footer{text-align:center;margin-top:1.4rem;color:#044}
+    @media(max-width:860px){.hero{grid-template-columns:1fr}.hero img{order:-1}}
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>🐙 Polvo</h1>
+  <p>O mestre da camuflagem e inteligência marinha.</p>
+</header>
+
+<main>
+  <div class="card">
+    <div class="hero">
+      <div>
+        <h2>Visão Geral</h2>
+        <p>O polvo (<em>Octopus vulgaris</em> e diversas outras espécies) é um dos animais mais inteligentes do oceano. Ele possui <strong>três corações</strong>, sangue azul e um sistema nervoso extremamente complexo.</p>
+
+        <div class="stats">
+          <div class="stat"><strong>3</strong><span>Corações</span></div>
+          <div class="stat"><strong>Azul</strong><span>Cor do sangue</span></div>
+          <div class="stat"><strong>8</strong><span>Braços musculares</span></div>
+        </div>
+
+        <div class="fun">
+          <strong>Camuflagem Incrível</strong>
+          <small>O polvo consegue mudar completamente sua cor e textura em menos de um segundo para se misturar com o ambiente.</small>
+        </div>
+      </div>
+
+      <img src="https://media.istockphoto.com/id/495907882/pt/foto/polpo-comune-octopus-vulgaris.jpg?s=612x612&w=0&k=20&c=dC3gj6NMq-5Y-U7CKp7NtTjey9dv7Ond3DcR-qDnHkc=" alt="Polvo submerso">
+    </div>
+
+    <h2>Inteligência Impressionante</h2>
+    <p>Polvos são capazes de resolver labirintos, abrir potes, aprender por observação e até usar ferramentas — algo raríssimo no reino animal. Cada braço possui centenas de ventosas capazes de sentir textura e sabor.</p>
+
+    <h2>Locomoção e Defesa</h2>
+    <p>Para escapar, eles liberam um jato de tinta escura que confunde predadores. Podem nadar com propulsão a jato ou rastejar usando os braços. Em último caso, alguns até sacrificam um braço para fugir.</p>
+
+    <h2>Reprodução</h2>
+    <p>Após colocar milhares de ovos, a fêmea protege o ninho até que os filhotes eclodam — geralmente sem sobreviver depois devido ao esforço intenso.</p>
+
+    <div class="cta-row">
+      <a href="#" class="btn">⬅ Voltar</a>
+      <a href="https://www.nationalgeographic.com/animals/invertebrates/group/octopus" target="_blank" rel="noopener" class="btn secondary">Mais (National Geographic)</a>
+    </div>
+
+    <footer>
+      <p>Pronto! Assim que aprovar o estilo, gero a próxima página.</p>
+    </footer>
+  </div>
+</main>
+
+</body>
+</html>

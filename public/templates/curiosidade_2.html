@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Baleia-Azul - Fato Interessante</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg: #e6f8fa;
+      --accent-1: #007a8a;
+      --accent-2: #00bcd4;
+      --card: #c9f0f2;
+      --muted: #bfeef1;
+      --text: #033;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:'Poppins',sans-serif; background:var(--bg); color:var(--text);
+    }
+    header{
+      background: linear-gradient(180deg,var(--accent-1),var(--accent-2)); color:#fff; padding:2.2rem 1rem; text-align:center;
+    }
+    header h1{font-size:2.4rem; margin:0}
+    header p{margin:.4rem 0 0; opacity:.95}
+    main{max-width:980px;margin:1.8rem auto;padding:1rem}
+    .card{background:var(--card);border-radius:14px;padding:1.4rem;box-shadow:0 6px 18px rgba(0,0,0,.12)}
+    .hero{
+      display:grid;grid-template-columns: 1fr 320px;gap:1rem;align-items:center
+    }
+    .hero img{width:100%;height:auto;border-radius:10px;box-shadow:0 6px 14px rgba(0,0,0,.18)}
+    h2{color:#00596b;margin:1rem 0;border-left:6px solid var(--accent-2);padding-left:.7rem}
+    p,li{font-size:1rem}
+    ul{padding-left:1.2rem}
+    .stats{display:flex;gap:12px;flex-wrap:wrap;margin-top:.8rem}
+    .stat{background:var(--muted);padding:.6rem .9rem;border-radius:10px;min-width:140px;text-align:center}
+    .stat strong{display:block;font-size:1.2rem}
+    .fun{background:#fff;border-radius:10px;padding:.9rem;margin-top:1rem;border-left:6px solid var(--accent-2)}
+    .fun small{display:block;color:#044}
+    .cta-row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:1.2rem}
+    .btn{background:var(--accent-1);color:#fff;padding:.6rem .9rem;border-radius:8px;text-decoration:none;font-weight:600;display:inline-block}
+    .btn.secondary{background:var(--accent-2);color:#033}
+    footer{margin-top:1.2rem;text-align:center;color:#045}
+    @media(max-width:860px){
+      .hero{grid-template-columns:1fr;}
+      .hero img{order:-1}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🐋 Baleia-Azul</h1>
+    <p>O maior animal que já existiu — mais impressionante do que a imaginação.</p>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="hero">
+        <div>
+          <h2>Visão Rápida</h2>
+          <p>A baleia-azul (<em>Balaenoptera musculus</em>) é o maior animal conhecido na história da Terra. Com comprimento que pode ultrapassar <strong>30 metros</strong> e peso de até <strong>180 toneladas</strong>, sua presença domina os oceanos abertos.</p>
+
+          <div class="stats" aria-hidden="false">
+            <div class="stat"><strong>30 m+</strong><span>Comprimento máximo</span></div>
+            <div class="stat"><strong>180 t</strong><span>Peso aproximado</span></div>
+            <div class="stat"><strong>Krill</strong><span>Alimento principal</span></div>
+          </div>
+
+          <div class="fun" role="note">
+            <strong>Vozes que atravessam o oceano</strong>
+            <small>As vocalizações das baleias-azuis são tão potentes que podem ser ouvidas por outras baleias a milhares de quilômetros de distância — e são as mais baixas registradas entre animais.</small>
+          </div>
+
+        </div>
+
+        <img src="https://media.istockphoto.com/id/2170573114/pt/foto/blue-whale-diving-deep-underwater.jpg?s=612x612&w=0&k=20&c=mtfZrXVzlLTE9n8HZoA98VGCpbx9xC7z6UMqi2Syh_4=" alt="Baleia-azul nadando em mar profundo">
+      </div>
+
+      <h2>Alimentação e Filtração</h2>
+      <p>Baleias-azuis alimentam-se quase exclusivamente de <strong>krill</strong> — pequenos crustáceos parecidos com camarões. Elas engolem grandes volumes de água e expõem-no através de suas barbatanas, retendo o krill enquanto a água volta para o mar. Em uma única fedida, uma baleia pode ingerir toneladas de krill.</p>
+
+      <h2>Comportamento e Migração</h2>
+      <p>Esses gigantes realizam migrações sazonais — alimentando-se em altas latitudes no verão e migrando para águas mais quentes no inverno para reprodução. Apesar do tamanho, são nadadores elegantes e podem alcançar velocidades moderadas quando necessário.</p>
+
+      <h2>Ameaças e Conservação</h2>
+      <p>A caça comercial do século 20 levou a quedas dramáticas nas populações. Embora a caça comercial tenha sido amplamente proibida, as baleias-azuis ainda enfrentam riscos: colisões com navios, ruído oceânico, mudanças climáticas que afetam a disponibilidade de krill e poluição.</p>
+
+      <div class="cta-row">
+        <a class="btn" href="#">⬅ Voltar</a>
+        <a class="btn secondary" href="https://www.nationalgeographic.com/animals/mammals/facts/blue-whale" target="_blank" rel="noopener">Mais (National Geographic)</a>
+      </div>
+
+      <footer>
+        <p>Quer que eu gere a próxima página? Posso criar: Polvo, Cavalo-marinho, Água-viva, Golfinho, Peixe-lua, Tubarão-da-Groenlândia, Recifes de coral e mais.</p>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>
